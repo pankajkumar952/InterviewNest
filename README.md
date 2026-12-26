@@ -6,13 +6,28 @@
 
 An intelligent interview ecosystem connecting candidates and recruiters through AI-powered interviews, real-time video communication, facial analysis, and personalized career guidance.
 
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-[![AI](https://img.shields.io/badge/AI-Powered-purple?style=for-the-badge)](https://groq.com/)
+<br/>
+
+<a href="https://interviewnest-9r31.onrender.com/">
+  <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-Visit_InterviewNest-success?style=for-the-badge" alt="Live Demo"/>
+</a>
+<a href="https://github.com/pankajkumar952/InterviewNest">
+  <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github" alt="GitHub Repository"/>
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI-Powered-purple?style=for-the-badge"/>
+
+<br/>
 
 ![Platform](https://img.shields.io/badge/Platform-Web-blue?style=flat-square)
 ![License](https://img.shields.io/badge/License-0BSD-success?style=flat-square)
+
+**🌐 Live Application:** [https://interviewnest-9r31.onrender.com/](https://interviewnest-9r31.onrender.com/)
 
 </div>
 
@@ -22,9 +37,40 @@ An intelligent interview ecosystem connecting candidates and recruiters through 
 
 **InterviewNest** is a full-stack AI-powered video interview platform designed to simplify interview preparation and recruitment.
 
-It provides separate experiences for candidates and recruiters, combining AI-driven interviews, live video communication, facial analysis, and career development resources in one platform.
+It provides separate experiences for candidates and recruiters, combining AI-driven interviews, real-time video communication, facial analysis, and career development resources in one integrated ecosystem.
 
 Candidates can practice interviews, participate in recruiter-assigned sessions, review interview reports, and improve their skills. Recruiters can manage candidate interactions and conduct live video interviews through dedicated dashboards.
+
+### 🎯 What InterviewNest Offers
+
+- AI-powered mock interview experiences.
+- Separate candidate and recruiter dashboards.
+- Recruiter-assigned interviews.
+- Optional AI avatar integration.
+- Real-time video interviews using WebRTC.
+- Facial analysis using computer vision.
+- AI-generated interview reports and insights.
+- Mentorship, study materials, and interview roadmaps.
+
+---
+
+## 🌐 Live Demo
+
+<div align="center">
+
+### Experience InterviewNest
+
+<a href="https://interviewnest-9r31.onrender.com/">
+  <img src="https://img.shields.io/badge/🚀_OPEN_LIVE_APPLICATION-Visit_Now-success?style=for-the-badge" alt="Open Live Application"/>
+</a>
+
+**Live Website:** https://interviewnest-9r31.onrender.com/
+
+**Source Code:** https://github.com/pankajkumar952/InterviewNest
+
+</div>
+
+---
 
 ## ✨ Key Features
 
@@ -83,7 +129,7 @@ Candidates can practice interviews, participate in recruiter-assigned sessions, 
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=react,vite,nodejs,express,mongodb,js,html,css,git,github)](https://skillicons.dev)
+<img src="https://skillicons.dev/icons?i=react,vite,nodejs,express,mongodb,js,html,css,git,github" alt="Technology Stack"/>
 
 </div>
 
@@ -110,6 +156,10 @@ flowchart TD
     H --> J["WebRTC Video Communication"]
     J --> B
     J --> C
+
+    style A fill:#6C5CE7,color:#fff
+    style E fill:#11998e,color:#fff
+    style F fill:#2980b9,color:#fff
 ```
 
 ---
@@ -150,6 +200,8 @@ Follow these instructions to set up InterviewNest locally.
 
 ### Prerequisites
 
+Install the following before starting:
+
 - [Node.js](https://nodejs.org/) — Version 20.19+ or 22.12+
 - [MongoDB](https://www.mongodb.com/) — Local installation or MongoDB Atlas
 - [Git](https://git-scm.com/)
@@ -159,13 +211,17 @@ Follow these instructions to set up InterviewNest locally.
 
 ```bash
 git clone https://github.com/pankajkumar952/InterviewNest.git
+
 cd InterviewNest
 ```
 
 ### 2. Backend Setup
 
+Navigate to the backend directory:
+
 ```bash
 cd Backend
+
 npm install
 ```
 
@@ -177,13 +233,13 @@ cp .env.example .env
 
 Configure the required environment variables in `.env`.
 
-Start the backend:
+Start the backend development server:
 
 ```bash
 npm run dev
 ```
 
-Backend API:
+**Backend API:**
 
 ```text
 http://localhost:7000
@@ -191,20 +247,21 @@ http://localhost:7000
 
 ### 3. Frontend Setup
 
-Open a second terminal from the project root:
+Open a new terminal from the project root:
 
 ```bash
 cd frontend
+
 npm install
 ```
 
-Create your environment file:
+Create your frontend environment file:
 
 ```bash
 cp .env.example .env
 ```
 
-Start the frontend:
+Start the frontend development server:
 
 ```bash
 npm run dev
@@ -216,9 +273,13 @@ Open your browser:
 
 **http://localhost:4500**
 
+Your local InterviewNest application should now be accessible.
+
 ---
 
 ## 🔐 Environment Variables
+
+Configure the following variables before running the application.
 
 ### Backend Configuration
 
@@ -227,10 +288,10 @@ File: `Backend/.env`
 | Variable | Description |
 |---|---|
 | `MONGODB_URI` | MongoDB database connection string |
-| `JWT_SECRET` | Authentication token secret |
+| `JWT_SECRET` | Secret used for authentication tokens |
 | `RECRUITER_SIGNUP_CODE` | Recruiter registration code |
 | `CORS_ORIGINS` | Comma-separated allowed frontend origins |
-| `GROQ_API_KEY` | Groq API key |
+| `GROQ_API_KEY` | Groq API key for AI functionality |
 | `GROQ_MODEL` | AI model configuration |
 | `LIVEAVATAR_API_KEY` | LiveAvatar API key (optional) |
 | `LIVEAVATAR_AVATAR_ID` | LiveAvatar avatar identifier (optional) |
@@ -247,7 +308,7 @@ File: `frontend/.env`
 | Variable | Description |
 |---|---|
 | `VITE_BACKEND_URL` | Backend API base URL |
-| `VITE_SITE_URL` | Public frontend URL for production builds |
+| `VITE_SITE_URL` | Public frontend URL used during production builds |
 
 > 🔒 **Security:** Never commit `.env` files, API keys, JWT secrets, database credentials, or other sensitive configuration to GitHub.
 
@@ -259,6 +320,7 @@ File: `frontend/.env`
 
 ```bash
 cd Backend
+
 npm test
 ```
 
@@ -266,6 +328,7 @@ npm test
 
 ```bash
 cd frontend
+
 npm test
 ```
 
@@ -273,9 +336,13 @@ npm test
 
 ## ☁️ Deployment — Render
 
-InterviewNest supports deployment through a Render Web Service.
+InterviewNest is deployed using a Render Web Service.
 
-### Deployment Configuration
+### Live Deployment
+
+**Production URL:** [https://interviewnest-9r31.onrender.com/](https://interviewnest-9r31.onrender.com/)
+
+### Render Configuration
 
 | Setting | Configuration |
 |---|---|
@@ -284,7 +351,7 @@ InterviewNest supports deployment through a Render Web Service.
 | Build Command | See below |
 | Start Command | `npm start --prefix Backend` |
 
-**Build Command:**
+### Build Command
 
 ```bash
 npm install --include=dev --prefix frontend &&
@@ -292,7 +359,7 @@ npm run build --prefix frontend &&
 npm install --prefix Backend
 ```
 
-**Start Command:**
+### Start Command
 
 ```bash
 npm start --prefix Backend
@@ -350,14 +417,18 @@ Its primary goals are:
 
 **Full Stack Developer | Software Engineer | AI Enthusiast**
 
-[![GitHub](https://img.shields.io/badge/GitHub-pankajkumar952-181717?style=for-the-badge&logo=github)](https://github.com/pankajkumar952)
+<a href="https://github.com/pankajkumar952">
+  <img src="https://img.shields.io/badge/GitHub-pankajkumar952-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/pankaj-kumar-0b82a8238/)
+<a href="https://www.linkedin.com/in/pankaj-kumar-0b82a8238/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
 
----
+<br/><br/>
 
 ⭐ If you find InterviewNest useful or interesting, consider giving this repository a star!
 
-**InterviewNest — Your Next Opportunity Starts Here. 🚀**
+### InterviewNest — Your Next Opportunity Starts Here. 🚀
 
 </div>
