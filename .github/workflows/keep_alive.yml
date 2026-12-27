@@ -12,4 +12,4 @@ jobs:
 
     steps:
       - name: Ping website
-        run: curl -L --fail --silent --show-error "https://interviewnest-9r31.onrender.com/"
+                run: curl -L --fail --silent --show-error --retry 3 --retry-delay 20 --max-time 120 "https://interviewnest-9r31.onrender.com/"
