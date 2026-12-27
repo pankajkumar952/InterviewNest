@@ -12,4 +12,4 @@ jobs:
 
     steps:
       - name: Ping website
-        run: curl -L --fail --silent --show-error ""
+        run: curl -L --fail --silent --show-error "https://interviewnest-9r31.onrender.com/"
